@@ -1,0 +1,1 @@
+RL does not beat the threshold controller on throughput and meets the FER target (RL FER 0.0017, threshold FER 0.0017).

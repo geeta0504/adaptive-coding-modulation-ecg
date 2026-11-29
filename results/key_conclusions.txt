@@ -1,0 +1,6 @@
+Frames per controller per trace: 800; mean SNR 15.0 dB, shadowing std 4 dB, delay 2 frames, estimate error 1.0 dB (shadowing trace).
+1. AMC threshold controller: throughput 2.449 bits/symbol vs fixed BPSK-Conv 0.491 (5.0x higher).
+2. Reliability: AMC FER 0.0037 vs fixed 64QAM-LDPC5/6 FER 0.6488 (target 0.01).
+3. Oracle (perfect SNR, no delay) throughput 3.056; AMC reaches 80% of it (FER oracle 0.0025).
+4. Report look-up table: throughput 2.265, FER 0.0063 (see report_table_check.csv for where it is too aggressive).
+5. Switch rate 0.354/frame, energy 0.448 (units of symbol energy) per delivered bit vs 2.167 for fixed BPSK-Conv.

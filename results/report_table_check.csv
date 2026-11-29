@@ -1,0 +1,6 @@
+range_db,mode,mode_threshold_db,bottom_of_range_db,headroom_db,verdict
+<3,1,2.0,0,-2.0,too aggressive (FER>1e-2 at range bottom)
+3-8,2,4.0,3,-1.0,too aggressive (FER>1e-2 at range bottom)
+8-14,3,6.0,8,2.0,about right
+14-20,6,12.0,14,2.0,about right
+>20,10,20.0,20,0.0,about right

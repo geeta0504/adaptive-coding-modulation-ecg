@@ -1,0 +1,21 @@
+channel,mode,description,fer_1e2_db,fer_1e3_db,fer_1e1_db
+awgn,1,BPSK Conv 1/2,2.0,6.0,0.0
+awgn,2,QPSK Conv 1/2,4.0,10.0,4.0
+awgn,3,QPSK LDPC 3/4,6.0,10.0,6.0
+awgn,4,16QAM Conv 1/2,10.0,14.0,8.0
+awgn,5,16QAM LDPC 1/2,10.0,16.0,8.0
+awgn,6,16QAM LDPC 3/4,12.0,18.0,12.0
+awgn,7,64QAM Conv 2/3,16.0,22.0,16.0
+awgn,8,64QAM LDPC 2/3,16.0,22.0,16.0
+awgn,9,64QAM LDPC 3/4,18.0,24.0,18.0
+awgn,10,64QAM LDPC 5/6,20.0,24.0,18.0
+rayleigh,1,BPSK Conv 1/2,18.0,,10.0
+rayleigh,2,QPSK Conv 1/2,20.0,,12.0
+rayleigh,3,QPSK LDPC 3/4,26.0,,16.0
+rayleigh,4,16QAM Conv 1/2,30.0,,18.0
+rayleigh,5,16QAM LDPC 1/2,28.0,,18.0
+rayleigh,6,16QAM LDPC 3/4,30.0,,22.0
+rayleigh,7,64QAM Conv 2/3,,,24.0
+rayleigh,8,64QAM LDPC 2/3,,,26.0
+rayleigh,9,64QAM LDPC 3/4,,,26.0
+rayleigh,10,64QAM LDPC 5/6,,,26.0
